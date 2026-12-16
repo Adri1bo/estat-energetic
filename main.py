@@ -112,7 +112,7 @@ def grafic_mapa(df,tema,nombres='enters',colors="YlGnBu"):
     elif nombres =='reals':
         range_color=[-df['valor_si'].abs().max(), df['valor_si'].abs().max()]
         
-    fig1 = px.choropleth_mapbox(
+    fig1 = px.choropleth_map(
         df,
         geojson=df.geometry,
         locations=df.index,
