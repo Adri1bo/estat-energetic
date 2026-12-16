@@ -121,7 +121,7 @@ def grafic_mapa(df,tema,nombres='enters',colors="YlGnBu"):
         range_color=range_color,
         hover_name='Comarca',
         custom_data=['valor_si', 'unitat_si'],
-        mapbox_style="carto-positron",
+        map_style="carto-positron",
         zoom=6,
         center={"lat": 41.8, "lon": 1.5},
         height=500
